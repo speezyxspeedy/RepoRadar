@@ -1,0 +1,95 @@
+@import "tailwindcss";
+@import "@xyflow/react/dist/style.css";
+
+@layer base {
+  :root {
+    --rr-bg: #09090d;
+    --rr-surface: #111117;
+    --rr-surface-elevated: #16161f;
+    --rr-border: rgba(255, 255, 255, 0.08);
+    --rr-border-strong: rgba(255, 255, 255, 0.14);
+    --rr-text: #e6e8ef;
+    --rr-text-muted: #8b91a3;
+    --rr-violet: #8b5cf6;
+    --rr-cyan: #06b6d4;
+    --font-display: 'Plus Jakarta Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-sans: 'DM Sans', -apple-system, BlinkMacSystemFont, sans-serif;
+    --font-mono: 'JetBrains Mono', ui-monospace, SFMono-Regular, monospace;
+  }
+
+  html,
+  body {
+    background-color: var(--rr-bg);
+    color: var(--rr-text);
+    font-family: var(--font-sans);
+    letter-spacing: 0.005em;
+  }
+
+  h1,
+  h2,
+  h3,
+  h4 {
+    font-family: var(--font-display);
+    text-wrap: balance;
+  }
+
+  code,
+  pre,
+  .font-mono {
+    font-family: var(--font-mono);
+  }
+}
+
+.tabular-nums {
+  font-variant-numeric: tabular-nums;
+}
+
+/* Custom subtle scrollbars for dark developer workspace */
+::-webkit-scrollbar {
+  width: 7px;
+  height: 7px;
+}
+
+::-webkit-scrollbar-track {
+  background: #0c0c12;
+}
+
+::-webkit-scrollbar-thumb {
+  background: #232433;
+  border-radius: 3px;
+}
+
+::-webkit-scrollbar-thumb:hover {
+  background: #35374d;
+}
+
+/* React Flow dark theme overrides */
+.react-flow__controls {
+  background: #111117 !important;
+  border: 1px solid rgba(255, 255, 255, 0.09) !important;
+  border-radius: 4px !important;
+  box-shadow: none !important;
+}
+
+.react-flow__controls-button {
+  background: #111117 !important;
+  border-bottom: 1px solid rgba(255, 255, 255, 0.08) !important;
+  color: #a1a7b8 !important;
+  fill: #a1a7b8 !important;
+}
+
+.react-flow__controls-button:hover {
+  background: #1a1b26 !important;
+  color: #e6e8ef !important;
+  fill: #e6e8ef !important;
+}
+
+.react-flow__minimap {
+  background: #0d0d13 !important;
+  border: 1px solid rgba(255, 255, 255, 0.08) !important;
+  border-radius: 4px !important;
+}
+
+.react-flow__attribution {
+  display: none !important;
+}
